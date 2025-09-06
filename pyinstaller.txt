@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --add-data "img;img" --add-data "snd;snd" --icon="jumpy.ico" main.py
